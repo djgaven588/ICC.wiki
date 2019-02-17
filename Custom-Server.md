@@ -1,3 +1,5 @@
+Note: This is incomplete and missing things which are important, for instance: The header which indicates how long of a message (in bytes) that you should be looking for. Reading over the examples will help you in figuring this out.
+
 Want to make a custom server? Perfect! Let's get started.
 
 Your server will need to be made in a language which supports TCP communication. Once you have selected a language, we can begin.
