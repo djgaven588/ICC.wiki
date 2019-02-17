@@ -1,3 +1,5 @@
+Note: This is incomplete and missing things which are important, for instance: The header which indicates how long of a message (in bytes) that you should be looking for. Reading over the examples will help you in figuring this out.
+
 Want to make your own custom client? You have come to the right place. Here you will find what you need to do to make a client that works with all servers. Let's get started!
 
 First, you will need to be able to create a TCP connection in order to make a client. Almost any programming language will have the ability to do so, so pick whichever one supports it that you are comfortable with.
