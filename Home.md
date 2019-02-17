@@ -1,1 +1,2 @@
-Welcome to the IRC wiki!
+Welcome to the wiki!
+You will find some information on the project on the Information Page, and can find how to make your own client or server in the Custom Client, and Custom Server pages respectively.
