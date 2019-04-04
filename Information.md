@@ -2,4 +2,4 @@ This project is intended to be a more modern, more universal, more customizable 
 
 The goal of this project is to bring IRC like communication back to life in a way that you can make it your very own.
 
-As long as you can make a TCP connection, you can pretty much make your own client or server from scratch and it work with everything!
+As long as you can make a TCP connection, your halfway to making your own client or server!
